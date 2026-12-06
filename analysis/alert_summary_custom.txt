@@ -1,0 +1,35 @@
+   3120 LOCAL Possible SYN scan
+   2993 LOCAL Gobuster user-agent
+    170 SURICATA ICMPv4 unknown code
+    128 ET SCAN Possible Nmap User-Agent Observed
+     43 SURICATA HTTP unable to match response to request
+     25 SURICATA TCP wscale over maximum
+     19 ET INFO Possible Kali Linux hostname in DHCP Request Packet
+     18 SURICATA Applayer Detect protocol only one direction
+     14 ET INFO GNU/Linux APT User-Agent Outbound likely related to package management
+     10 LOCAL SQLi UNION SELECT in URI
+      9 LOCAL Nikto user-agent
+      7 SURICATA STREAM 3way handshake wrong seq wrong ack
+      7 SURICATA HTTP Host header ambiguous
+      6 SURICATA HTTP Request excessive header repetition
+      4 SURICATA HTTP compression bomb
+      4 ET WEB_SERVER ColdFusion administrator access
+      3 SURICATA HTTP missing Host header
+      3 ET INFO Spring Boot Actuator Health Check Request
+      2 SURICATA HTTP Host header invalid
+      2 ET WEB_SPECIFIC_APPS Wordpress LiteSpeed Cache Plugin debug.log Access Attempt (CVE-2024-44000)
+      2 ET WEB_SPECIFIC_APPS Adobe ColdFusion Access Control Bypass (CVE-2023-38205)
+      2 ET WEB_SERVER ColdFusion componentutils access
+      2 ET INFO Request to Hidden Environment File - Inbound
+      2 ET EXPLOIT Possible Citrix Application Delivery Controller Arbitrary Code Execution Attempt (CVE-2019-19781) M4
+      2 ET EXPLOIT Possible Citrix Application Delivery Controller Arbitrary Code Execution Attempt (CVE-2019-19781)
+      2 ET EXPLOIT Fortinet FortiOS/FortiProxy SSL VPN Web Portal Path Traversal (CVE-2018-13379)
+      2 ET EXPLOIT F5 TMUI RCE vulnerability CVE-2020-5902 Attempt M2
+      2 ET EXPLOIT F5 TMUI RCE vulnerability CVE-2020-5902 Attempt M1
+      2 ET EXPLOIT D-Link DSL-2750B Command Injection Attempt (CVE-2016-20017)
+      2 ET EXPLOIT D-Link DSL-2750B - OS Command Injection
+      2 ET EXPLOIT Citrix Application Delivery Controller Arbitrary Code Execution Attempt Scanner Attempt (CVE-2019-19781)
+      2 ET EXPLOIT Cisco RV320/RV325 Config Disclosure Attempt Inbound (CVE-2019-1653)
+      2 ET EXPLOIT Cisco ASA/Firepower Unauthenticated File Read  (CVE-2020-3452) M3
+      2 ET EXPLOIT Cisco ASA and Firepower Path Traversal Vulnerability M1 (CVE-2020-3452)
+      1 SURICATA HTTP Request unrecognized authorization method

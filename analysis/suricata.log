@@ -1,0 +1,500 @@
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: cpu: CPUs/cores online: 2
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: suricata: Setting engine mode to IDS mode by default
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: exception-policy: master exception-policy set to: auto
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: suricata: Preparing unexpected signal handling
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: privs: dropped the caps for main thread
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: conf: Running in live mode, activating unix socket
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: logopenfile: fast output device (regular) initialized: fast.log
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: logopenfile: stats output device (regular) initialized: stats.log
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Warning: detect: 1 rule files specified, but no rules were loaded!
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[64971 - Suricata-Main] 2026-12-05 23:03:19 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[64971 - Suricata-Main] 2026-12-05 23:03:20 Error: af-packet: eth0: failed to find interface type: No such device
+[64971 - Suricata-Main] 2026-12-05 23:03:20 Info: runmodes: eth0: creating 2 threads
+[64976 - W#01-eth0] 2026-12-05 23:03:20 Error: af-packet: eth0: failed to find interface: No such device
+[64976 - W#01-eth0] 2026-12-05 23:03:20 Error: af-packet: eth0: failed to init socket for interface
+[64971 - Suricata-Main] 2026-12-05 23:03:20 Error: threads: thread "W#01-eth0" failed to start: flags 0422
+[65019 - Suricata-Main] 2026-12-05 23:03:20 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[65019 - Suricata-Main] 2026-12-05 23:03:20 Info: cpu: CPUs/cores online: 2
+[65019 - Suricata-Main] 2026-12-05 23:03:20 Info: suricata: Setting engine mode to IDS mode by default
+[65019 - Suricata-Main] 2026-12-05 23:03:20 Info: exception-policy: master exception-policy set to: auto
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: suricata: Preparing unexpected signal handling
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: privs: dropped the caps for main thread
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: conf: Running in live mode, activating unix socket
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: logopenfile: fast output device (regular) initialized: fast.log
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: logopenfile: stats output device (regular) initialized: stats.log
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Warning: detect: 1 rule files specified, but no rules were loaded!
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Error: af-packet: eth0: failed to find interface type: No such device
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Info: runmodes: eth0: creating 2 threads
+[65062 - W#01-eth0] 2026-12-05 23:03:21 Error: af-packet: eth0: failed to find interface: No such device
+[65062 - W#01-eth0] 2026-12-05 23:03:21 Error: af-packet: eth0: failed to init socket for interface
+[65019 - Suricata-Main] 2026-12-05 23:03:21 Error: threads: thread "W#01-eth0" failed to start: flags 0422
+[65104 - Suricata-Main] 2026-12-05 23:03:21 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[65104 - Suricata-Main] 2026-12-05 23:03:21 Info: cpu: CPUs/cores online: 2
+[65104 - Suricata-Main] 2026-12-05 23:03:21 Info: suricata: Setting engine mode to IDS mode by default
+[65104 - Suricata-Main] 2026-12-05 23:03:21 Info: exception-policy: master exception-policy set to: auto
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: suricata: Preparing unexpected signal handling
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: privs: dropped the caps for main thread
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: conf: Running in live mode, activating unix socket
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: logopenfile: fast output device (regular) initialized: fast.log
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: logopenfile: stats output device (regular) initialized: stats.log
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Warning: detect: 1 rule files specified, but no rules were loaded!
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Error: af-packet: eth0: failed to find interface type: No such device
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Info: runmodes: eth0: creating 2 threads
+[65123 - W#01-eth0] 2026-12-05 23:03:22 Error: af-packet: eth0: failed to find interface: No such device
+[65123 - W#01-eth0] 2026-12-05 23:03:22 Error: af-packet: eth0: failed to init socket for interface
+[65104 - Suricata-Main] 2026-12-05 23:03:22 Error: threads: thread "W#01-eth0" failed to start: flags 0422
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: cpu: CPUs/cores online: 2
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: suricata: Setting engine mode to IDS mode by default
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: exception-policy: master exception-policy set to: auto
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: suricata: Preparing unexpected signal handling
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: privs: dropped the caps for main thread
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: conf: Running in live mode, activating unix socket
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: logopenfile: fast output device (regular) initialized: fast.log
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: logopenfile: stats output device (regular) initialized: stats.log
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Warning: detect: 1 rule files specified, but no rules were loaded!
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Error: af-packet: eth0: failed to find interface type: No such device
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Info: runmodes: eth0: creating 2 threads
+[65172 - W#01-eth0] 2026-12-05 23:03:22 Error: af-packet: eth0: failed to find interface: No such device
+[65172 - W#01-eth0] 2026-12-05 23:03:22 Error: af-packet: eth0: failed to init socket for interface
+[65154 - Suricata-Main] 2026-12-05 23:03:22 Error: threads: thread "W#01-eth0" failed to start: flags 0422
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: cpu: CPUs/cores online: 2
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: suricata: Setting engine mode to IDS mode by default
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: exception-policy: master exception-policy set to: auto
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: suricata: Preparing unexpected signal handling
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: privs: dropped the caps for main thread
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: conf: Running in live mode, activating unix socket
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: logopenfile: fast output device (regular) initialized: fast.log
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: logopenfile: stats output device (regular) initialized: stats.log
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Warning: detect: No rule files match the pattern /var/lib/suricata/rules/suricata.rules
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Warning: detect: 1 rule files specified, but no rules were loaded!
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: detect: 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[65306 - Suricata-Main] 2026-12-05 23:03:24 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[65306 - Suricata-Main] 2026-12-05 23:03:25 Error: af-packet: eth0: failed to find interface type: No such device
+[65306 - Suricata-Main] 2026-12-05 23:03:25 Info: runmodes: eth0: creating 2 threads
+[65382 - W#01-eth0] 2026-12-05 23:03:25 Error: af-packet: eth0: failed to find interface: No such device
+[65382 - W#01-eth0] 2026-12-05 23:03:25 Error: af-packet: eth0: failed to init socket for interface
+[65306 - Suricata-Main] 2026-12-05 23:03:25 Error: threads: thread "W#01-eth0" failed to start: flags 0422
+[66232 - Suricata-Main] 2026-12-05 23:52:45 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[66232 - Suricata-Main] 2026-12-05 23:52:45 Info: cpu: CPUs/cores online: 2
+[66232 - Suricata-Main] 2026-12-05 23:52:45 Info: suricata: Running suricata under test mode
+[66232 - Suricata-Main] 2026-12-05 23:52:45 Info: suricata: Setting engine mode to IDS mode by default
+[66232 - Suricata-Main] 2026-12-05 23:52:45 Info: exception-policy: master exception-policy set to: auto
+[66232 - Suricata-Main] 2026-12-05 23:52:46 Info: suricata: Preparing unexpected signal handling
+[66232 - Suricata-Main] 2026-12-05 23:52:46 Info: logopenfile: fast output device (regular) initialized: fast.log
+[66232 - Suricata-Main] 2026-12-05 23:52:46 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[66232 - Suricata-Main] 2026-12-05 23:52:46 Info: logopenfile: stats output device (regular) initialized: stats.log
+[66232 - Suricata-Main] 2026-12-05 23:53:14 Info: detect: 1 rule files processed. 53670 rules successfully loaded, 0 rules failed, 0 rules skipped
+[66232 - Suricata-Main] 2026-12-05 23:53:14 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[66232 - Suricata-Main] 2026-12-05 23:53:15 Info: detect: 53675 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47601 inspect application layer, 111 are decoder event only
+[66232 - Suricata-Main] 2026-12-05 23:53:22 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Info: cpu: CPUs/cores online: 2
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Info: suricata: Setting engine mode to IDS mode by default
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Info: exception-policy: master exception-policy set to: auto
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Info: suricata: Preparing unexpected signal handling
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Info: privs: dropped the caps for main thread
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Info: conf: Running in live mode, activating unix socket
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Info: logopenfile: fast output device (regular) initialized: fast.log
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[66327 - Suricata-Main] 2026-12-05 23:54:23 Info: logopenfile: stats output device (regular) initialized: stats.log
+[66327 - Suricata-Main] 2026-12-05 23:55:08 Info: detect: 1 rule files processed. 53670 rules successfully loaded, 0 rules failed, 0 rules skipped
+[66327 - Suricata-Main] 2026-12-05 23:55:08 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[66327 - Suricata-Main] 2026-12-05 23:55:09 Info: detect: 53675 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47601 inspect application layer, 111 are decoder event only
+[66327 - Suricata-Main] 2026-12-05 23:55:12 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[66327 - Suricata-Main] 2026-12-05 23:55:12 Info: runmodes: ens33: creating 2 threads
+[66352 - W#01-ens33] 2026-12-05 23:55:12 Info: ioctl: ens33: MTU 1500
+[66327 - Suricata-Main] 2026-12-05 23:55:12 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[66651 - Suricata-Main] 2026-12-06 00:11:14 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[66651 - Suricata-Main] 2026-12-06 00:11:14 Info: cpu: CPUs/cores online: 2
+[66651 - Suricata-Main] 2026-12-06 00:11:14 Info: suricata: Running suricata under test mode
+[66651 - Suricata-Main] 2026-12-06 00:11:14 Info: suricata: Setting engine mode to IDS mode by default
+[66651 - Suricata-Main] 2026-12-06 00:11:14 Info: exception-policy: master exception-policy set to: auto
+[66651 - Suricata-Main] 2026-12-06 00:11:15 Info: suricata: Preparing unexpected signal handling
+[66651 - Suricata-Main] 2026-12-06 00:11:15 Info: logopenfile: fast output device (regular) initialized: fast.log
+[66651 - Suricata-Main] 2026-12-06 00:11:15 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[66651 - Suricata-Main] 2026-12-06 00:11:15 Info: logopenfile: stats output device (regular) initialized: stats.log
+[66651 - Suricata-Main] 2026-12-06 00:12:01 Info: detect: 1 rule files processed. 53670 rules successfully loaded, 0 rules failed, 0 rules skipped
+[66651 - Suricata-Main] 2026-12-06 00:12:02 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[66651 - Suricata-Main] 2026-12-06 00:12:03 Info: detect: 53675 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47601 inspect application layer, 111 are decoder event only
+[66651 - Suricata-Main] 2026-12-06 00:12:08 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[66688 - Suricata-Main] 2026-12-06 00:13:37 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[66688 - Suricata-Main] 2026-12-06 00:13:37 Info: cpu: CPUs/cores online: 2
+[66688 - Suricata-Main] 2026-12-06 00:13:37 Info: suricata: Running suricata under test mode
+[66688 - Suricata-Main] 2026-12-06 00:13:37 Info: suricata: Setting engine mode to IDS mode by default
+[66688 - Suricata-Main] 2026-12-06 00:13:37 Info: exception-policy: master exception-policy set to: auto
+[66688 - Suricata-Main] 2026-12-06 00:13:37 Info: suricata: Preparing unexpected signal handling
+[66688 - Suricata-Main] 2026-12-06 00:13:37 Info: logopenfile: fast output device (regular) initialized: fast.log
+[66688 - Suricata-Main] 2026-12-06 00:13:37 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[66688 - Suricata-Main] 2026-12-06 00:13:37 Info: logopenfile: stats output device (regular) initialized: stats.log
+[66688 - Suricata-Main] 2026-12-06 00:14:01 Info: detect: 1 rule files processed. 53670 rules successfully loaded, 0 rules failed, 0 rules skipped
+[66688 - Suricata-Main] 2026-12-06 00:14:01 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[66688 - Suricata-Main] 2026-12-06 00:14:02 Info: detect: 53675 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47601 inspect application layer, 111 are decoder event only
+[66688 - Suricata-Main] 2026-12-06 00:14:04 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[66815 - Suricata-Main] 2026-12-06 00:24:56 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[66815 - Suricata-Main] 2026-12-06 00:24:56 Info: cpu: CPUs/cores online: 2
+[66815 - Suricata-Main] 2026-12-06 00:24:56 Info: suricata: Running suricata under test mode
+[66815 - Suricata-Main] 2026-12-06 00:24:56 Info: suricata: Setting engine mode to IDS mode by default
+[66815 - Suricata-Main] 2026-12-06 00:24:56 Info: exception-policy: master exception-policy set to: auto
+[66815 - Suricata-Main] 2026-12-06 00:24:56 Info: suricata: Preparing unexpected signal handling
+[66815 - Suricata-Main] 2026-12-06 00:24:56 Info: logopenfile: fast output device (regular) initialized: fast.log
+[66815 - Suricata-Main] 2026-12-06 00:24:56 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[66815 - Suricata-Main] 2026-12-06 00:24:56 Info: logopenfile: stats output device (regular) initialized: stats.log
+[66815 - Suricata-Main] 2026-12-06 00:25:24 Info: detect: 1 rule files processed. 53670 rules successfully loaded, 0 rules failed, 0 rules skipped
+[66815 - Suricata-Main] 2026-12-06 00:25:25 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[66815 - Suricata-Main] 2026-12-06 00:25:25 Info: detect: 53675 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47601 inspect application layer, 111 are decoder event only
+[66815 - Suricata-Main] 2026-12-06 00:25:30 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[66972 - Suricata-Main] 2026-12-06 00:33:29 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[66972 - Suricata-Main] 2026-12-06 00:33:29 Info: cpu: CPUs/cores online: 2
+[66972 - Suricata-Main] 2026-12-06 00:33:29 Info: suricata: Running suricata under test mode
+[66972 - Suricata-Main] 2026-12-06 00:33:29 Info: suricata: Setting engine mode to IDS mode by default
+[66972 - Suricata-Main] 2026-12-06 00:33:29 Info: exception-policy: master exception-policy set to: auto
+[66972 - Suricata-Main] 2026-12-06 00:33:29 Info: suricata: Preparing unexpected signal handling
+[66972 - Suricata-Main] 2026-12-06 00:33:30 Info: logopenfile: fast output device (regular) initialized: fast.log
+[66972 - Suricata-Main] 2026-12-06 00:33:30 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[66972 - Suricata-Main] 2026-12-06 00:33:30 Info: logopenfile: stats output device (regular) initialized: stats.log
+[66972 - Suricata-Main] 2026-12-06 00:33:53 Info: detect: 1 rule files processed. 53670 rules successfully loaded, 0 rules failed, 0 rules skipped
+[66972 - Suricata-Main] 2026-12-06 00:33:53 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[66972 - Suricata-Main] 2026-12-06 00:33:53 Info: detect: 53675 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47601 inspect application layer, 111 are decoder event only
+[66972 - Suricata-Main] 2026-12-06 00:33:56 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[66327 - Suricata-Main] 2026-12-06 00:38:19 Notice: suricata: Signal Received.  Stopping engine.
+[66327 - Suricata-Main] 2026-12-06 00:38:20 Info: suricata: time elapsed 2588.804s
+[66327 - Suricata-Main] 2026-12-06 00:38:28 Info: counters: Alerts: 0
+[66351 - US] 2026-12-06 00:38:29 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket' closed
+[66327 - Suricata-Main] 2026-12-06 00:39:27 Notice: device: ens33: packets: 10824, drops: 99 (0.91%), invalid chksum: 0
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Info: cpu: CPUs/cores online: 2
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Info: suricata: Setting engine mode to IDS mode by default
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Info: exception-policy: master exception-policy set to: auto
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Info: suricata: Preparing unexpected signal handling
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Info: privs: dropped the caps for main thread
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Info: conf: Running in live mode, activating unix socket
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Info: logopenfile: fast output device (regular) initialized: fast.log
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[67020 - Suricata-Main] 2026-12-06 00:39:28 Info: logopenfile: stats output device (regular) initialized: stats.log
+[67020 - Suricata-Main] 2026-12-06 00:39:51 Info: detect: 1 rule files processed. 53670 rules successfully loaded, 0 rules failed, 0 rules skipped
+[67020 - Suricata-Main] 2026-12-06 00:39:51 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[67020 - Suricata-Main] 2026-12-06 00:39:51 Info: detect: 53675 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47601 inspect application layer, 111 are decoder event only
+[67020 - Suricata-Main] 2026-12-06 00:39:54 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[67020 - Suricata-Main] 2026-12-06 00:39:54 Info: runmodes: ens33: creating 2 threads
+[67030 - W#01-ens33] 2026-12-06 00:39:54 Info: ioctl: ens33: MTU 1500
+[67020 - Suricata-Main] 2026-12-06 00:39:54 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[67068 - Suricata-Main] 2026-12-06 00:41:25 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[67068 - Suricata-Main] 2026-12-06 00:41:25 Info: cpu: CPUs/cores online: 2
+[67068 - Suricata-Main] 2026-12-06 00:41:25 Info: suricata: Running suricata under test mode
+[67068 - Suricata-Main] 2026-12-06 00:41:25 Info: suricata: Setting engine mode to IDS mode by default
+[67068 - Suricata-Main] 2026-12-06 00:41:25 Info: exception-policy: master exception-policy set to: auto
+[67068 - Suricata-Main] 2026-12-06 00:41:25 Info: suricata: Preparing unexpected signal handling
+[67068 - Suricata-Main] 2026-12-06 00:41:25 Info: logopenfile: fast output device (regular) initialized: fast.log
+[67068 - Suricata-Main] 2026-12-06 00:41:25 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[67068 - Suricata-Main] 2026-12-06 00:41:25 Info: logopenfile: stats output device (regular) initialized: stats.log
+[67068 - Suricata-Main] 2026-12-06 00:41:47 Info: detect: 1 rule files processed. 53670 rules successfully loaded, 0 rules failed, 0 rules skipped
+[67068 - Suricata-Main] 2026-12-06 00:41:48 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[67068 - Suricata-Main] 2026-12-06 00:41:48 Info: detect: 53675 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47601 inspect application layer, 111 are decoder event only
+[67068 - Suricata-Main] 2026-12-06 00:41:50 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[67296 - Suricata-Main] 2026-12-06 00:51:52 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[67296 - Suricata-Main] 2026-12-06 00:51:52 Info: cpu: CPUs/cores online: 2
+[67296 - Suricata-Main] 2026-12-06 00:51:52 Info: suricata: Running suricata under test mode
+[67296 - Suricata-Main] 2026-12-06 00:51:52 Info: suricata: Setting engine mode to IDS mode by default
+[67296 - Suricata-Main] 2026-12-06 00:51:52 Info: exception-policy: master exception-policy set to: auto
+[67296 - Suricata-Main] 2026-12-06 00:51:52 Info: suricata: Preparing unexpected signal handling
+[67296 - Suricata-Main] 2026-12-06 00:51:52 Info: logopenfile: fast output device (regular) initialized: fast.log
+[67296 - Suricata-Main] 2026-12-06 00:51:52 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[67296 - Suricata-Main] 2026-12-06 00:51:52 Info: logopenfile: stats output device (regular) initialized: stats.log
+[67296 - Suricata-Main] 2026-12-06 00:52:15 Info: detect: 2 rule files processed. 53671 rules successfully loaded, 0 rules failed, 0 rules skipped
+[67296 - Suricata-Main] 2026-12-06 00:52:15 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[67296 - Suricata-Main] 2026-12-06 00:52:15 Info: detect: 53676 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47602 inspect application layer, 111 are decoder event only
+[67296 - Suricata-Main] 2026-12-06 00:52:35 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[67020 - Suricata-Main] 2026-12-06 00:52:40 Notice: suricata: Signal Received.  Stopping engine.
+[67020 - Suricata-Main] 2026-12-06 00:52:41 Info: suricata: time elapsed 767.345s
+[67020 - Suricata-Main] 2026-12-06 00:52:47 Info: counters: Alerts: 0
+[67029 - US] 2026-12-06 00:52:48 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket' closed
+[67020 - Suricata-Main] 2026-12-06 00:53:22 Notice: device: ens33: packets: 7211, drops: 45 (0.62%), invalid chksum: 0
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Info: cpu: CPUs/cores online: 2
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Info: suricata: Setting engine mode to IDS mode by default
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Info: exception-policy: master exception-policy set to: auto
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Info: suricata: Preparing unexpected signal handling
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Info: privs: dropped the caps for main thread
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Info: conf: Running in live mode, activating unix socket
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Info: logopenfile: fast output device (regular) initialized: fast.log
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[67312 - Suricata-Main] 2026-12-06 00:53:22 Info: logopenfile: stats output device (regular) initialized: stats.log
+[67312 - Suricata-Main] 2026-12-06 00:53:48 Info: detect: 2 rule files processed. 53671 rules successfully loaded, 0 rules failed, 0 rules skipped
+[67312 - Suricata-Main] 2026-12-06 00:53:50 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[67312 - Suricata-Main] 2026-12-06 00:53:50 Info: detect: 53676 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47602 inspect application layer, 111 are decoder event only
+[67312 - Suricata-Main] 2026-12-06 00:54:05 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[67312 - Suricata-Main] 2026-12-06 00:54:05 Info: runmodes: ens33: creating 2 threads
+[67323 - W#01-ens33] 2026-12-06 00:54:05 Info: ioctl: ens33: MTU 1500
+[67312 - Suricata-Main] 2026-12-06 00:54:06 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Info: cpu: CPUs/cores online: 2
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Info: suricata: Setting engine mode to IDS mode by default
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Info: exception-policy: master exception-policy set to: auto
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Info: suricata: Preparing unexpected signal handling
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Info: privs: dropped the caps for main thread
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Info: conf: Running in live mode, activating unix socket
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Info: logopenfile: fast output device (regular) initialized: fast.log
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[1584 - Suricata-Main] 2026-12-06 17:46:45 Info: logopenfile: stats output device (regular) initialized: stats.log
+[1584 - Suricata-Main] 2026-12-06 17:48:28 Info: detect: 2 rule files processed. 53671 rules successfully loaded, 0 rules failed, 0 rules skipped
+[1584 - Suricata-Main] 2026-12-06 17:48:31 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[1584 - Suricata-Main] 2026-12-06 17:48:32 Info: detect: 53676 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47602 inspect application layer, 111 are decoder event only
+[1584 - Suricata-Main] 2026-12-06 17:48:35 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[1584 - Suricata-Main] 2026-12-06 17:48:35 Error: unix-manager: failed to create socket directory /var/run/suricata/: Permission denied
+[1584 - Suricata-Main] 2026-12-06 17:48:35 Warning: unix-manager: Unable to create unix command socket
+[1584 - Suricata-Main] 2026-12-06 17:48:35 Info: runmodes: ens33: creating 2 threads
+[4113 - W#01-ens33] 2026-12-06 17:48:35 Info: ioctl: ens33: MTU 1500
+[1584 - Suricata-Main] 2026-12-06 17:48:35 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[1584 - Suricata-Main] 2026-12-06 18:32:16 Notice: suricata: Signal Received.  Stopping engine.
+[1584 - Suricata-Main] 2026-12-06 18:32:17 Info: suricata: time elapsed 2622.536s
+[1584 - Suricata-Main] 2026-12-06 18:32:23 Info: counters: Alerts: 70
+[1584 - Suricata-Main] 2026-12-06 18:32:50 Notice: device: ens33: packets: 434902, drops: 15487 (3.56%), invalid chksum: 0
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Info: cpu: CPUs/cores online: 2
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Info: suricata: Setting engine mode to IDS mode by default
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Info: exception-policy: master exception-policy set to: auto
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Info: suricata: Preparing unexpected signal handling
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Info: privs: dropped the caps for main thread
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Info: conf: Running in live mode, activating unix socket
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Info: logopenfile: fast output device (regular) initialized: fast.log
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[4826 - Suricata-Main] 2026-12-06 18:33:26 Info: logopenfile: stats output device (regular) initialized: stats.log
+[4826 - Suricata-Main] 2026-12-06 18:34:10 Info: detect: 2 rule files processed. 53671 rules successfully loaded, 0 rules failed, 0 rules skipped
+[4826 - Suricata-Main] 2026-12-06 18:34:10 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[4826 - Suricata-Main] 2026-12-06 18:34:10 Info: detect: 53676 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47602 inspect application layer, 111 are decoder event only
+[4826 - Suricata-Main] 2026-12-06 18:34:14 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[4826 - Suricata-Main] 2026-12-06 18:34:14 Error: unix-manager: failed to create socket directory /var/run/suricata/: Permission denied
+[4826 - Suricata-Main] 2026-12-06 18:34:14 Warning: unix-manager: Unable to create unix command socket
+[4826 - Suricata-Main] 2026-12-06 18:34:14 Info: runmodes: ens33: creating 2 threads
+[4838 - W#01-ens33] 2026-12-06 18:34:14 Info: ioctl: ens33: MTU 1500
+[4826 - Suricata-Main] 2026-12-06 18:34:14 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[6518 - Suricata-Main] 2026-12-06 22:09:52 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[6518 - Suricata-Main] 2026-12-06 22:09:52 Info: cpu: CPUs/cores online: 2
+[6518 - Suricata-Main] 2026-12-06 22:09:52 Info: suricata: Running suricata under test mode
+[6518 - Suricata-Main] 2026-12-06 22:09:52 Info: suricata: Setting engine mode to IDS mode by default
+[6518 - Suricata-Main] 2026-12-06 22:09:52 Info: exception-policy: master exception-policy set to: auto
+[6518 - Suricata-Main] 2026-12-06 22:09:53 Info: suricata: Preparing unexpected signal handling
+[6518 - Suricata-Main] 2026-12-06 22:09:54 Info: logopenfile: fast output device (regular) initialized: fast.log
+[6518 - Suricata-Main] 2026-12-06 22:09:54 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[6518 - Suricata-Main] 2026-12-06 22:09:54 Info: logopenfile: stats output device (regular) initialized: stats.log
+[6518 - Suricata-Main] 2026-12-06 22:10:22 Error: detect-parse: Duplicate signature "alert tcp any any -> $HOME_NET any (msg:"LOCAL Possible SYN scan"; flags:S; threshold:type both, track by_src, count 20, seconds 5; classtype:attempted-recon; sid:1000001; rev:1;)"
+[6518 - Suricata-Main] 2026-12-06 22:10:22 Error: detect: error parsing signature "alert tcp any any -> $HOME_NET any (msg:"LOCAL Possible SYN scan"; flags:S; threshold:type both, track by_src, count 20, seconds 5; classtype:attempted-recon; sid:1000001; rev:1;)" from file /var/lib/suricata/rules/local.rules at line 2
+[6518 - Suricata-Main] 2026-12-06 22:10:22 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 1 rules failed, 0 rules skipped
+[6518 - Suricata-Main] 2026-12-06 22:10:22 Error: suricata: Loading signatures failed.
+[6576 - Suricata-Main] 2026-12-06 22:16:17 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[6576 - Suricata-Main] 2026-12-06 22:16:17 Info: cpu: CPUs/cores online: 2
+[6576 - Suricata-Main] 2026-12-06 22:16:17 Info: suricata: Running suricata under test mode
+[6576 - Suricata-Main] 2026-12-06 22:16:17 Info: suricata: Setting engine mode to IDS mode by default
+[6576 - Suricata-Main] 2026-12-06 22:16:17 Info: exception-policy: master exception-policy set to: auto
+[6576 - Suricata-Main] 2026-12-06 22:16:18 Info: suricata: Preparing unexpected signal handling
+[6576 - Suricata-Main] 2026-12-06 22:16:18 Info: logopenfile: fast output device (regular) initialized: fast.log
+[6576 - Suricata-Main] 2026-12-06 22:16:18 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[6576 - Suricata-Main] 2026-12-06 22:16:18 Info: logopenfile: stats output device (regular) initialized: stats.log
+[6576 - Suricata-Main] 2026-12-06 22:17:17 Info: detect: 2 rule files processed. 53675 rules successfully loaded, 0 rules failed, 0 rules skipped
+[6576 - Suricata-Main] 2026-12-06 22:17:17 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[6576 - Suricata-Main] 2026-12-06 22:17:17 Info: detect: 53680 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47605 inspect application layer, 111 are decoder event only
+[6576 - Suricata-Main] 2026-12-06 22:17:48 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[4826 - Suricata-Main] 2026-12-06 22:18:33 Notice: suricata: Signal Received.  Stopping engine.
+[4826 - Suricata-Main] 2026-12-06 22:18:35 Info: suricata: time elapsed 13461.296s
+[4826 - Suricata-Main] 2026-12-06 22:18:45 Info: counters: Alerts: 340
+[4826 - Suricata-Main] 2026-12-06 22:19:31 Notice: device: ens33: packets: 596488, drops: 25311 (4.24%), invalid chksum: 0
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Info: cpu: CPUs/cores online: 2
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Info: suricata: Setting engine mode to IDS mode by default
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Info: exception-policy: master exception-policy set to: auto
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Info: suricata: Preparing unexpected signal handling
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Info: privs: dropped the caps for main thread
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Info: conf: Running in live mode, activating unix socket
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Info: logopenfile: fast output device (regular) initialized: fast.log
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[6620 - Suricata-Main] 2026-12-06 22:19:31 Info: logopenfile: stats output device (regular) initialized: stats.log
+[6620 - Suricata-Main] 2026-12-06 22:20:18 Info: detect: 2 rule files processed. 53675 rules successfully loaded, 0 rules failed, 0 rules skipped
+[6620 - Suricata-Main] 2026-12-06 22:20:18 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[6620 - Suricata-Main] 2026-12-06 22:20:18 Info: detect: 53680 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47605 inspect application layer, 111 are decoder event only
+[6620 - Suricata-Main] 2026-12-06 22:20:23 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[6620 - Suricata-Main] 2026-12-06 22:20:23 Error: unix-manager: failed to create socket directory /var/run/suricata/: Permission denied
+[6620 - Suricata-Main] 2026-12-06 22:20:23 Warning: unix-manager: Unable to create unix command socket
+[6620 - Suricata-Main] 2026-12-06 22:20:23 Info: runmodes: ens33: creating 2 threads
+[6631 - W#01-ens33] 2026-12-06 22:20:24 Info: ioctl: ens33: MTU 1500
+[6620 - Suricata-Main] 2026-12-06 22:20:25 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[7000 - Suricata-Main] 2026-12-06 22:39:27 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[7000 - Suricata-Main] 2026-12-06 22:39:27 Info: cpu: CPUs/cores online: 2
+[7000 - Suricata-Main] 2026-12-06 22:39:27 Info: suricata: Running suricata under test mode
+[7000 - Suricata-Main] 2026-12-06 22:39:27 Info: suricata: Setting engine mode to IDS mode by default
+[7000 - Suricata-Main] 2026-12-06 22:39:27 Info: exception-policy: master exception-policy set to: auto
+[7000 - Suricata-Main] 2026-12-06 22:39:27 Info: suricata: Preparing unexpected signal handling
+[7000 - Suricata-Main] 2026-12-06 22:39:27 Info: logopenfile: fast output device (regular) initialized: fast.log
+[7000 - Suricata-Main] 2026-12-06 22:39:27 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[7000 - Suricata-Main] 2026-12-06 22:39:27 Info: logopenfile: stats output device (regular) initialized: stats.log
+[7000 - Suricata-Main] 2026-12-06 22:40:38 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 0 rules failed, 0 rules skipped
+[7000 - Suricata-Main] 2026-12-06 22:40:39 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[7000 - Suricata-Main] 2026-12-06 22:40:40 Info: detect: 53679 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47604 inspect application layer, 111 are decoder event only
+[7000 - Suricata-Main] 2026-12-06 22:41:13 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[6620 - Suricata-Main] 2026-12-06 22:41:18 Notice: suricata: Signal Received.  Stopping engine.
+[6620 - Suricata-Main] 2026-12-06 22:41:20 Info: suricata: time elapsed 1256.614s
+[6620 - Suricata-Main] 2026-12-06 22:41:28 Info: counters: Alerts: 1
+[6620 - Suricata-Main] 2026-12-06 22:42:09 Notice: device: ens33: packets: 6125, drops: 148 (2.42%), invalid chksum: 0
+[7042 - Suricata-Main] 2026-12-06 22:42:09 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[7042 - Suricata-Main] 2026-12-06 22:42:09 Info: cpu: CPUs/cores online: 2
+[7042 - Suricata-Main] 2026-12-06 22:42:09 Info: suricata: Setting engine mode to IDS mode by default
+[7042 - Suricata-Main] 2026-12-06 22:42:09 Info: exception-policy: master exception-policy set to: auto
+[7042 - Suricata-Main] 2026-12-06 22:42:10 Info: suricata: Preparing unexpected signal handling
+[7042 - Suricata-Main] 2026-12-06 22:42:10 Info: privs: dropped the caps for main thread
+[7042 - Suricata-Main] 2026-12-06 22:42:10 Info: conf: Running in live mode, activating unix socket
+[7042 - Suricata-Main] 2026-12-06 22:42:10 Info: logopenfile: fast output device (regular) initialized: fast.log
+[7042 - Suricata-Main] 2026-12-06 22:42:10 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[7042 - Suricata-Main] 2026-12-06 22:42:10 Info: logopenfile: stats output device (regular) initialized: stats.log
+[7042 - Suricata-Main] 2026-12-06 22:42:53 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 0 rules failed, 0 rules skipped
+[7042 - Suricata-Main] 2026-12-06 22:42:53 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[7042 - Suricata-Main] 2026-12-06 22:42:53 Info: detect: 53679 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47604 inspect application layer, 111 are decoder event only
+[7042 - Suricata-Main] 2026-12-06 22:42:56 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[7042 - Suricata-Main] 2026-12-06 22:42:56 Error: unix-manager: failed to create socket directory /var/run/suricata/: Permission denied
+[7042 - Suricata-Main] 2026-12-06 22:42:56 Warning: unix-manager: Unable to create unix command socket
+[7042 - Suricata-Main] 2026-12-06 22:42:56 Info: runmodes: ens33: creating 2 threads
+[7044 - W#01-ens33] 2026-12-06 22:42:57 Info: ioctl: ens33: MTU 1500
+[7042 - Suricata-Main] 2026-12-06 22:42:57 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[7384 - Suricata-Main] 2026-12-06 23:13:06 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[7384 - Suricata-Main] 2026-12-06 23:13:06 Info: cpu: CPUs/cores online: 2
+[7384 - Suricata-Main] 2026-12-06 23:13:06 Info: suricata: Running suricata under test mode
+[7384 - Suricata-Main] 2026-12-06 23:13:06 Info: suricata: Setting engine mode to IDS mode by default
+[7384 - Suricata-Main] 2026-12-06 23:13:06 Info: exception-policy: master exception-policy set to: auto
+[7384 - Suricata-Main] 2026-12-06 23:13:06 Info: suricata: Preparing unexpected signal handling
+[7384 - Suricata-Main] 2026-12-06 23:13:07 Info: logopenfile: fast output device (regular) initialized: fast.log
+[7384 - Suricata-Main] 2026-12-06 23:13:07 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[7384 - Suricata-Main] 2026-12-06 23:13:07 Info: logopenfile: stats output device (regular) initialized: stats.log
+[7384 - Suricata-Main] 2026-12-06 23:14:11 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 0 rules failed, 0 rules skipped
+[7384 - Suricata-Main] 2026-12-06 23:14:11 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[7384 - Suricata-Main] 2026-12-06 23:14:11 Info: detect: 53679 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47604 inspect application layer, 111 are decoder event only
+[7384 - Suricata-Main] 2026-12-06 23:14:27 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[7042 - Suricata-Main] 2026-12-06 23:14:29 Notice: suricata: Signal Received.  Stopping engine.
+[7042 - Suricata-Main] 2026-12-06 23:14:31 Info: suricata: time elapsed 1894.524s
+[7042 - Suricata-Main] 2026-12-06 23:14:40 Info: counters: Alerts: 2410
+[7042 - Suricata-Main] 2026-12-06 23:15:28 Notice: device: ens33: packets: 619857, drops: 72630 (11.72%), invalid chksum: 0
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Info: cpu: CPUs/cores online: 2
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Info: suricata: Setting engine mode to IDS mode by default
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Info: exception-policy: master exception-policy set to: auto
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Info: suricata: Preparing unexpected signal handling
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Info: privs: dropped the caps for main thread
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Info: conf: Running in live mode, activating unix socket
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Info: logopenfile: fast output device (regular) initialized: fast.log
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[7410 - Suricata-Main] 2026-12-06 23:15:29 Info: logopenfile: stats output device (regular) initialized: stats.log
+[7410 - Suricata-Main] 2026-12-06 23:15:55 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 0 rules failed, 0 rules skipped
+[7410 - Suricata-Main] 2026-12-06 23:15:55 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[7410 - Suricata-Main] 2026-12-06 23:15:55 Info: detect: 53679 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47604 inspect application layer, 111 are decoder event only
+[7410 - Suricata-Main] 2026-12-06 23:15:57 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[7410 - Suricata-Main] 2026-12-06 23:15:57 Error: unix-manager: failed to create socket directory /var/run/suricata/: Permission denied
+[7410 - Suricata-Main] 2026-12-06 23:15:57 Warning: unix-manager: Unable to create unix command socket
+[7410 - Suricata-Main] 2026-12-06 23:15:57 Info: runmodes: ens33: creating 2 threads
+[7413 - W#01-ens33] 2026-12-06 23:15:57 Info: ioctl: ens33: MTU 1500
+[7410 - Suricata-Main] 2026-12-06 23:15:57 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[7424 - Suricata-Main] 2026-12-06 23:16:16 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[7424 - Suricata-Main] 2026-12-06 23:16:16 Info: cpu: CPUs/cores online: 2
+[7424 - Suricata-Main] 2026-12-06 23:16:16 Info: suricata: Running suricata under test mode
+[7424 - Suricata-Main] 2026-12-06 23:16:16 Info: suricata: Setting engine mode to IDS mode by default
+[7424 - Suricata-Main] 2026-12-06 23:16:16 Info: exception-policy: master exception-policy set to: auto
+[7424 - Suricata-Main] 2026-12-06 23:16:16 Info: suricata: Preparing unexpected signal handling
+[7424 - Suricata-Main] 2026-12-06 23:16:16 Info: logopenfile: fast output device (regular) initialized: fast.log
+[7424 - Suricata-Main] 2026-12-06 23:16:16 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[7424 - Suricata-Main] 2026-12-06 23:16:16 Info: logopenfile: stats output device (regular) initialized: stats.log
+[7424 - Suricata-Main] 2026-12-06 23:16:40 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 0 rules failed, 0 rules skipped
+[7424 - Suricata-Main] 2026-12-06 23:16:41 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[7424 - Suricata-Main] 2026-12-06 23:16:41 Info: detect: 53679 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47604 inspect application layer, 111 are decoder event only
+[7424 - Suricata-Main] 2026-12-06 23:16:43 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[7511 - Suricata-Main] 2026-12-06 23:20:25 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[7511 - Suricata-Main] 2026-12-06 23:20:25 Info: cpu: CPUs/cores online: 2
+[7511 - Suricata-Main] 2026-12-06 23:20:25 Info: suricata: Running suricata under test mode
+[7511 - Suricata-Main] 2026-12-06 23:20:25 Info: suricata: Setting engine mode to IDS mode by default
+[7511 - Suricata-Main] 2026-12-06 23:20:25 Info: exception-policy: master exception-policy set to: auto
+[7511 - Suricata-Main] 2026-12-06 23:20:25 Info: suricata: Preparing unexpected signal handling
+[7511 - Suricata-Main] 2026-12-06 23:20:25 Info: logopenfile: fast output device (regular) initialized: fast.log
+[7511 - Suricata-Main] 2026-12-06 23:20:25 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[7511 - Suricata-Main] 2026-12-06 23:20:25 Info: logopenfile: stats output device (regular) initialized: stats.log
+[7511 - Suricata-Main] 2026-12-06 23:20:44 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 0 rules failed, 0 rules skipped
+[7511 - Suricata-Main] 2026-12-06 23:20:44 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[7511 - Suricata-Main] 2026-12-06 23:20:44 Info: detect: 53679 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47604 inspect application layer, 111 are decoder event only
+[7511 - Suricata-Main] 2026-12-06 23:20:47 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[7410 - Suricata-Main] 2026-12-06 23:20:47 Notice: suricata: Signal Received.  Stopping engine.
+[7410 - Suricata-Main] 2026-12-06 23:20:48 Info: suricata: time elapsed 290.956s
+[7410 - Suricata-Main] 2026-12-06 23:20:51 Info: counters: Alerts: 1
+[7410 - Suricata-Main] 2026-12-06 23:21:00 Notice: device: ens33: packets: 1474, drops: 0 (0.00%), invalid chksum: 0
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Info: cpu: CPUs/cores online: 2
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Info: suricata: Setting engine mode to IDS mode by default
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Info: exception-policy: master exception-policy set to: auto
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Info: suricata: Preparing unexpected signal handling
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Info: privs: dropped the caps for main thread
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Info: conf: Running in live mode, activating unix socket
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Info: logopenfile: fast output device (regular) initialized: fast.log
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[7526 - Suricata-Main] 2026-12-06 23:21:00 Info: logopenfile: stats output device (regular) initialized: stats.log
+[7526 - Suricata-Main] 2026-12-06 23:21:18 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 0 rules failed, 0 rules skipped
+[7526 - Suricata-Main] 2026-12-06 23:21:18 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[7526 - Suricata-Main] 2026-12-06 23:21:18 Info: detect: 53679 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47604 inspect application layer, 111 are decoder event only
+[7526 - Suricata-Main] 2026-12-06 23:21:20 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[7526 - Suricata-Main] 2026-12-06 23:21:20 Error: unix-manager: failed to create socket directory /var/run/suricata/: Permission denied
+[7526 - Suricata-Main] 2026-12-06 23:21:20 Warning: unix-manager: Unable to create unix command socket
+[7526 - Suricata-Main] 2026-12-06 23:21:20 Info: runmodes: ens33: creating 2 threads
+[7528 - W#01-ens33] 2026-12-06 23:21:20 Info: ioctl: ens33: MTU 1500
+[7526 - Suricata-Main] 2026-12-06 23:21:21 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.
+[8270 - Suricata-Main] 2026-12-07 00:14:57 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[8270 - Suricata-Main] 2026-12-07 00:14:57 Info: cpu: CPUs/cores online: 2
+[8270 - Suricata-Main] 2026-12-07 00:14:57 Info: suricata: Running suricata under test mode
+[8270 - Suricata-Main] 2026-12-07 00:14:57 Info: suricata: Setting engine mode to IDS mode by default
+[8270 - Suricata-Main] 2026-12-07 00:14:57 Info: exception-policy: master exception-policy set to: auto
+[8270 - Suricata-Main] 2026-12-07 00:14:58 Info: suricata: Preparing unexpected signal handling
+[8270 - Suricata-Main] 2026-12-07 00:14:58 Info: logopenfile: fast output device (regular) initialized: fast.log
+[8270 - Suricata-Main] 2026-12-07 00:14:58 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[8270 - Suricata-Main] 2026-12-07 00:14:58 Info: logopenfile: stats output device (regular) initialized: stats.log
+[8270 - Suricata-Main] 2026-12-07 00:15:25 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 0 rules failed, 0 rules skipped
+[8270 - Suricata-Main] 2026-12-07 00:15:25 Info: threshold-config: Threshold config parsed: 1 rule(s) found
+[8270 - Suricata-Main] 2026-12-07 00:15:26 Info: detect: 53679 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47604 inspect application layer, 111 are decoder event only
+[8270 - Suricata-Main] 2026-12-07 00:15:29 Notice: suricata: Configuration provided was successfully loaded. Exiting.
+[7526 - Suricata-Main] 2026-12-07 00:15:30 Notice: suricata: Signal Received.  Stopping engine.
+[7526 - Suricata-Main] 2026-12-07 00:15:32 Info: suricata: time elapsed 3251.196s
+[7526 - Suricata-Main] 2026-12-07 00:15:37 Info: counters: Alerts: 3875
+[7526 - Suricata-Main] 2026-12-07 00:15:54 Notice: device: ens33: packets: 199582, drops: 42732 (21.41%), invalid chksum: 0
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Notice: suricata: This is Suricata version 8.0.8 RELEASE running in SYSTEM mode
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Info: cpu: CPUs/cores online: 2
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Info: suricata: Setting engine mode to IDS mode by default
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Info: exception-policy: master exception-policy set to: auto
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Info: suricata: Preparing unexpected signal handling
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Info: privs: dropped the caps for main thread
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Info: conf: Running in live mode, activating unix socket
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Info: logopenfile: fast output device (regular) initialized: fast.log
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[8295 - Suricata-Main] 2026-12-07 00:15:55 Info: logopenfile: stats output device (regular) initialized: stats.log
+[8295 - Suricata-Main] 2026-12-07 00:16:15 Info: detect: 2 rule files processed. 53674 rules successfully loaded, 0 rules failed, 0 rules skipped
+[8295 - Suricata-Main] 2026-12-07 00:16:15 Info: threshold-config: Threshold config parsed: 1 rule(s) found
+[8295 - Suricata-Main] 2026-12-07 00:16:15 Info: detect: 53679 signatures processed. 1288 are IP-only rules, 4549 are inspecting packet payload, 47604 inspect application layer, 111 are decoder event only
+[8295 - Suricata-Main] 2026-12-07 00:16:18 Info: unix-manager: unix socket '/var/run/suricata/suricata-command.socket'
+[8295 - Suricata-Main] 2026-12-07 00:16:18 Error: unix-manager: failed to create socket directory /var/run/suricata/: Permission denied
+[8295 - Suricata-Main] 2026-12-07 00:16:18 Warning: unix-manager: Unable to create unix command socket
+[8295 - Suricata-Main] 2026-12-07 00:16:18 Info: runmodes: ens33: creating 2 threads
+[8308 - W#01-ens33] 2026-12-07 00:16:18 Info: ioctl: ens33: MTU 1500
+[8295 - Suricata-Main] 2026-12-07 00:16:18 Notice: threads: Threads created -> W: 2 FM: 1 FR: 1   Engine started.

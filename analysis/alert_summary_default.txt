@@ -1,0 +1,31 @@
+    136 SURICATA ICMPv4 unknown code
+    104 ET SCAN Possible Nmap User-Agent Observed
+     20 SURICATA TCP wscale over maximum
+     14 ET INFO GNU/Linux APT User-Agent Outbound likely related to package management
+     12 ET INFO Possible Kali Linux hostname in DHCP Request Packet
+      9 SURICATA HTTP unable to match response to request
+      8 SURICATA Applayer Detect protocol only one direction
+      7 SURICATA STREAM 3way handshake wrong seq wrong ack
+      3 SURICATA HTTP Request excessive header repetition
+      3 SURICATA HTTP Host header ambiguous
+      2 SURICATA HTTP compression bomb
+      2 ET WEB_SERVER ColdFusion administrator access
+      1 SURICATA HTTP missing Host header
+      1 SURICATA HTTP Request unrecognized authorization method
+      1 SURICATA HTTP Host header invalid
+      1 ET WEB_SPECIFIC_APPS Wordpress LiteSpeed Cache Plugin debug.log Access Attempt (CVE-2024-44000)
+      1 ET WEB_SPECIFIC_APPS Adobe ColdFusion Access Control Bypass (CVE-2023-38205)
+      1 ET WEB_SERVER ColdFusion componentutils access
+      1 ET INFO Spring Boot Actuator Health Check Request
+      1 ET INFO Request to Hidden Environment File - Inbound
+      1 ET EXPLOIT Possible Citrix Application Delivery Controller Arbitrary Code Execution Attempt (CVE-2019-19781) M4
+      1 ET EXPLOIT Possible Citrix Application Delivery Controller Arbitrary Code Execution Attempt (CVE-2019-19781)
+      1 ET EXPLOIT Fortinet FortiOS/FortiProxy SSL VPN Web Portal Path Traversal (CVE-2018-13379)
+      1 ET EXPLOIT F5 TMUI RCE vulnerability CVE-2020-5902 Attempt M2
+      1 ET EXPLOIT F5 TMUI RCE vulnerability CVE-2020-5902 Attempt M1
+      1 ET EXPLOIT D-Link DSL-2750B Command Injection Attempt (CVE-2016-20017)
+      1 ET EXPLOIT D-Link DSL-2750B - OS Command Injection
+      1 ET EXPLOIT Citrix Application Delivery Controller Arbitrary Code Execution Attempt Scanner Attempt (CVE-2019-19781)
+      1 ET EXPLOIT Cisco RV320/RV325 Config Disclosure Attempt Inbound (CVE-2019-1653)
+      1 ET EXPLOIT Cisco ASA/Firepower Unauthenticated File Read  (CVE-2020-3452) M3
+      1 ET EXPLOIT Cisco ASA and Firepower Path Traversal Vulnerability M1 (CVE-2020-3452)
