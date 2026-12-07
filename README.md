@@ -4,7 +4,7 @@ Hands-on blue-team lab: a Suricata 8 IDS sensor on Ubuntu Server, attacked from 
 
 ## Lab Architecture
 
-!\[Lab topology: Kali attacker to Ubuntu Suricata sensor on VMware NAT VMnet8](architecture/topology.png)
+Lab topology: Kali attacker to Ubuntu Suricata sensor on VMware NAT VMnet8
 <img width="1192" height="630" alt="topology" src="https://github.com/user-attachments/assets/f78cb99f-7aaa-4c65-a069-e2d3c55cc1de" />
 
 |Item|Detail|
